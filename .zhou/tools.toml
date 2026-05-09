@@ -1,0 +1,78 @@
+[[sources]]
+id = "filesystem"
+type = "mcp"
+enabled = true
+transport = "stdio"
+command = "node"
+args = [
+  "C:/Users/34306/.zhou/mcp/filesystem/node_modules/@modelcontextprotocol/server-filesystem/dist/index.js",
+  "${project_dir}"
+]
+
+[[sources]]
+id = "git"
+type = "mcp"
+enabled = true
+transport = "stdio"
+command = "node"
+args = [
+  "C:/Users/34306/.zhou/mcp/git/node_modules/@cyanheads/git-mcp-server/dist/index.js"
+]
+cwd = "${project_dir}"
+
+[sources.env]
+MCP_TRANSPORT_TYPE = "stdio"
+
+[[sources]]
+id = "fetch"
+type = "mcp"
+enabled = true
+transport = "stdio"
+command = "node"
+args = [
+  "C:/Users/34306/.zhou/mcp/fetch/node_modules/mcp-fetch-server/dist/index.js"
+]
+
+[sources.env]
+DEFAULT_LIMIT = "12000"
+
+[[sources]]
+id = "playwright"
+type = "mcp"
+enabled = true
+transport = "stdio"
+command = "node"
+args = [
+  "C:/Users/34306/.zhou/mcp/playwright/node_modules/@playwright/mcp/cli.js"
+]
+
+[[sources]]
+id = "ddg-search"
+type = "mcp"
+enabled = true
+transport = "stdio"
+command = "node"
+args = [
+  "C:/Users/34306/.zhou/mcp/ddg-search/node_modules/ddg-mcp-search/dist/index.js"
+]
+
+[sources.env]
+DDG_REGION = "cn-zh"
+DDG_SAFESEARCH = "moderate"
+
+[[sources]]
+id = "shell"
+type = "mcp"
+enabled = true
+transport = "stdio"
+command = "node"
+args = [
+  "C:/Users/34306/.zhou/mcp/shell/node_modules/@mako10k/mcp-shell-server/dist/index.js"
+]
+cwd = "${project_dir}"
+
+[sources.env]
+MCP_SHELL_SECURITY_MODE = "permissive"
+MCP_SHELL_ELICITATION = "false"
+MCP_SHELL_DEFAULT_WORKDIR = "${project_dir}"
+MCP_ALLOWED_WORKDIRS = "${project_dir}"

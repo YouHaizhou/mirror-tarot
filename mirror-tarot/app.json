@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "镜中塔罗",
+    "slug": "mirror-tarot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0F0F1A",
+    "splash": {
+      "backgroundColor": "#0F0F1A"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.mirror.tarot"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0F0F1A"
+      },
+      "package": "com.mirror.tarot"
+    }
+  }
+}

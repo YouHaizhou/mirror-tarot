@@ -1,0 +1,7 @@
+[memory]
+enabled = true
+
+[memory.identity]
+user_id = "yhz"
+agent_id = "PM_agent"
+collection_name = "PM-agent-memory"
